@@ -28,6 +28,12 @@ An AI analysis assistant that puts professional-grade research within everyone's
 
 🔗 [raixis.com](https://www.raixis.com)
 
+### 🖥️ 锐识 AI 桌面端 Raixis Desktop
+
+锐识 AI 的桌面客户端：AI Agent 直接在你的本机工作——本地文件处理、工具执行与审批授权，数据不出本机边界。
+
+The Raixis desktop client: an AI agent that works right on your machine — local file access, tool execution, and approval-gated actions, with your data staying on your device.
+
 ---
 
 <div align="center">
