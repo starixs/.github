@@ -34,6 +34,14 @@ An AI analysis assistant that puts professional-grade research within everyone's
 
 The Raixis desktop client: an AI agent that works right on your machine — local file access, tool execution, and approval-gated actions, with your data staying on your device.
 
+### 🎙️ [SeedDive](https://github.com/starixs/SeedDive) · 豆包桌面助手
+
+用普通话语音控制 Mac。SeedDive 通过字节豆包 Seed 2.2 Turbo 看共享应用、指出按钮，也能按授权点击和输入。
+
+A Mandarin voice and screen agent for macOS, powered by Doubao Seed and built on Freefall.
+
+🔗 [项目主页](https://starixs.github.io/SeedDive/) · [交互动图](https://starixs.github.io/SeedDive/gif/) · [源码与非商业许可](https://github.com/starixs/SeedDive/blob/main/NOTICE.md)
+
 ---
 
 <div align="center">
