@@ -12,7 +12,7 @@ We build AI-powered business research and analysis products.
 
 ## 产品 Products
 
-### 🎙️ [StarDive](https://github.com/starixs/StarDive) · 中文语音桌面助手
+### <a href="https://github.com/starixs/StarDive"><img src="./stardive.svg" width="24" align="absmiddle" alt="" /></a> [StarDive](https://github.com/starixs/StarDive) · 中文语音桌面助手
 
 用中文语音控制 Mac 和 Windows。StarDive 基于 Freefall 开发，结合字节跳动豆包 Seed 与阿里通义千问优化中文语音识别、屏幕理解与桌面操作，可指出按钮、预演步骤，也能按授权点击和输入。
 
